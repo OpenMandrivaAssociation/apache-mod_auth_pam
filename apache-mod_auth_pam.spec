@@ -6,7 +6,7 @@
 Summary: 	Pam authorisation for Apache
 Name: 		apache-%{mod_name}
 Version: 	1.1.1
-Release: 	12
+Release: 	13
 License: 	LGPL
 Group: 		System/Servers
 URL: 		https://pam.sourceforge.net/mod_auth_pam/
